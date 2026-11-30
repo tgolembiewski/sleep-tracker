@@ -1115,6 +1115,18 @@
       "sleepSeconds": 17760,
       "sleepStart": "05:05",
       "steps": 6890
+    },
+    "2026-11-30": {
+      "bbDelta": 60,
+      "bbEnd": 66,
+      "bbStart": 5,
+      "cycleDayEnc": "vBo/ogfmFd2wqyM2l7wWbuRSdp3jaP7ZnHLXroZU",
+      "qualifier": "GOOD",
+      "sleepEnd": "10:58",
+      "sleepScore": 80,
+      "sleepSeconds": 32258,
+      "sleepStart": "01:58",
+      "steps": 6544
     }
   },
   "enc": {
@@ -1125,12 +1137,6 @@
     "layout": "base64(12-byte nonce || ciphertext || tag)",
     "saltFrom": "gate.json + 'sen-data'"
   },
-  "gap": {
-    "date": "2026-11-30",
-    "device": "vívoactive 5",
-    "deviceLastUpload": "2026-11-29T23:54:16+00:00",
-    "reason": "watch-not-synced"
-  },
-  "generatedAt": "2026-11-30T02:54:13+00:00",
+  "generatedAt": "2026-11-30T16:47:43+00:00",
   "tokenExpires": "2026-10-10"
 }
