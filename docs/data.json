@@ -1129,10 +1129,25 @@
       "steps": 7769
     },
     "2026-12-01": {
-      "bbDelta": null,
+      "bbDelta": 29,
+      "bbEnd": 43,
+      "bbStart": 14,
       "cycleDayEnc": "CoRzJfz05NG7NwUBHNXApC75UUW6uKpJTHn48+rr",
-      "sleepScore": null,
-      "steps": 170
+      "qualifier": "POOR",
+      "sleepEnd": "10:02",
+      "sleepScore": 55,
+      "sleepSeconds": 22440,
+      "sleepStart": "03:37",
+      "steps": 7549
+    },
+    "2026-12-02": {
+      "bbDelta": null,
+      "cycleDayEnc": "z2X7ctAGnSk/n1lionjhs5HTjYjC+8201EEwOthg",
+      "qualifier": "POOR",
+      "sleepEnd": "08:26",
+      "sleepScore": 41,
+      "sleepSeconds": 20091,
+      "sleepStart": "02:23"
     }
   },
   "enc": {
@@ -1144,11 +1159,11 @@
     "saltFrom": "gate.json + 'sen-data'"
   },
   "gap": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "device": "vívoactive 5",
-    "deviceLastUpload": "2026-12-01T00:16:07+00:00",
+    "deviceLastUpload": "2026-12-02T22:39:34+00:00",
     "reason": "watch-not-synced"
   },
-  "generatedAt": "2026-12-02T11:57:39+00:00",
+  "generatedAt": "2026-12-03T04:49:41+00:00",
   "tokenExpires": "2026-10-10"
 }
