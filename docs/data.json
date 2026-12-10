@@ -1240,11 +1240,11 @@
     "saltFrom": "gate.json + 'sen-data'"
   },
   "gap": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "device": "vívoactive 5",
     "deviceLastUpload": "2026-12-09T00:53:21+00:00",
-    "reason": "not-recorded"
+    "reason": "watch-not-synced"
   },
-  "generatedAt": "2026-12-09T01:13:18+00:00",
+  "generatedAt": "2026-12-10T04:28:28+00:00",
   "tokenExpires": "2026-10-10"
 }
