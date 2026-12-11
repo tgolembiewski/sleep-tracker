@@ -1247,6 +1247,12 @@
       "sleepSeconds": 24840,
       "sleepStart": "03:22",
       "steps": 8353
+    },
+    "2026-12-11": {
+      "bbDelta": null,
+      "cycleDayEnc": "WkS+QBieShYZW7zp+3A777UclzH6eVxdiVNLf20=",
+      "sleepScore": null,
+      "steps": 528
     }
   },
   "enc": {
@@ -1260,9 +1266,9 @@
   "gap": {
     "date": "2026-12-11",
     "device": "vívoactive 5",
-    "deviceLastUpload": "2026-12-10T23:25:57+00:00",
-    "reason": "watch-not-synced"
+    "deviceLastUpload": "2026-12-11T07:22:40+00:00",
+    "reason": "not-recorded"
   },
-  "generatedAt": "2026-12-11T06:45:59+00:00",
+  "generatedAt": "2026-12-11T07:30:52+00:00",
   "tokenExpires": "2026-10-10"
 }
