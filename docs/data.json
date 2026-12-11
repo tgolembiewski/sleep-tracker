@@ -1249,10 +1249,16 @@
       "steps": 8353
     },
     "2026-12-11": {
-      "bbDelta": null,
+      "bbDelta": 39,
+      "bbEnd": 44,
+      "bbStart": 5,
       "cycleDayEnc": "WkS+QBieShYZW7zp+3A777UclzH6eVxdiVNLf20=",
-      "sleepScore": null,
-      "steps": 528
+      "qualifier": "POOR",
+      "sleepEnd": "10:34",
+      "sleepScore": 51,
+      "sleepSeconds": 20700,
+      "sleepStart": "03:11",
+      "steps": 5973
     }
   },
   "enc": {
@@ -1263,12 +1269,6 @@
     "layout": "base64(12-byte nonce || ciphertext || tag)",
     "saltFrom": "gate.json + 'sen-data'"
   },
-  "gap": {
-    "date": "2026-12-11",
-    "device": "vívoactive 5",
-    "deviceLastUpload": "2026-12-11T07:22:40+00:00",
-    "reason": "not-recorded"
-  },
-  "generatedAt": "2026-12-11T07:30:52+00:00",
+  "generatedAt": "2026-12-11T21:52:16+00:00",
   "tokenExpires": "2026-10-10"
 }
