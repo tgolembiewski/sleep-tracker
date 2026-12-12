@@ -1258,7 +1258,7 @@
       "sleepScore": 51,
       "sleepSeconds": 20700,
       "sleepStart": "03:11",
-      "steps": 5973
+      "steps": 7189
     }
   },
   "enc": {
@@ -1269,6 +1269,12 @@
     "layout": "base64(12-byte nonce || ciphertext || tag)",
     "saltFrom": "gate.json + 'sen-data'"
   },
-  "generatedAt": "2026-12-11T21:52:16+00:00",
+  "gap": {
+    "date": "2026-12-12",
+    "device": "vívoactive 5",
+    "deviceLastUpload": "2026-12-11T23:31:16+00:00",
+    "reason": "watch-not-synced"
+  },
+  "generatedAt": "2026-12-12T06:43:09+00:00",
   "tokenExpires": "2026-10-10"
 }
