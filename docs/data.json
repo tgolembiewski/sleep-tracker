@@ -1290,6 +1290,12 @@
     "layout": "base64(12-byte nonce || ciphertext || tag)",
     "saltFrom": "gate.json + 'sen-data'"
   },
-  "generatedAt": "2026-12-13T19:51:01+00:00",
+  "gap": {
+    "date": "2026-12-14",
+    "device": "vívoactive 5",
+    "deviceLastUpload": "2026-12-12T23:29:48+00:00",
+    "reason": "watch-not-synced"
+  },
+  "generatedAt": "2026-12-14T04:31:35+00:00",
   "tokenExpires": "2026-10-10"
 }
