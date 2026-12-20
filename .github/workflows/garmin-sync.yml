@@ -1,7 +1,7 @@
 name: Garmin sync
 
 on:
-  schedule:
+  #schedule:
     # Times are UTC and cron does not follow daylight saving, so the window is
     # the union of both Polish offsets: 05:00-11:59 UTC is 07:00-13:59 in
     # summer (UTC+2) and 06:00-12:59 in winter (UTC+1), covering a 07:00-11:00
@@ -12,13 +12,13 @@ on:
     # high-frequency schedule on a free public repository, and it drops them
     # silently, so asking for four runs an hour delivered about three a day.
     # The odd minute keeps us off :00 and :30, which are the most contended.
-    - cron: "7 5,6,7,8,9,10,11 * * *"
+    #- cron: "7 5,6,7,8,9,10,11 * * *"
     # Spread chances through the rest of the day. A morning run that GitHub
     # dropped means the night is late, not lost: whichever of these fires
     # first backfills it, and the rest cost nothing once it is on file.
-    - cron: "37 13,17,21 * * *"
+    #- cron: "37 13,17,21 * * *"
     # One wider pass later on to catch a watch that synced late.
-    - cron: "0 15 * * *"
+    #- cron: "0 15 * * *"
   workflow_dispatch:
     inputs:
       days:
